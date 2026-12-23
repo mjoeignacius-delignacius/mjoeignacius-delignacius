@@ -31,7 +31,7 @@
       </ul>
     </td>
     <td width="35%" align="center">
-      <img src="profile.jpg" width="200" alt="Joe Ignacius M" />
+      <img src="https://github.com/user-attachments/assets/bebb3250-5432-4944-b222-e365a8f9cc05" width="200" alt="Joe Ignacius M" />
     </td>
   </tr>
 </table>
